@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | Vaibik</title>
+  <meta name="description" content="Privacy policy for the Vaibik Discord bot: what it receives, what it stores, and which outside services it uses.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="bar-inner">
+      <a class="brand" href="index.html">Vaibik</a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="sheet legal">
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: December 8, 2026</p>
+      <p>Vaibik is a Discord bot run by bgwxs ("the operator", "we"). You can reach the operator at <a href="mailto:timzinczenko@gmail.com">timzinczenko@gmail.com</a> or on Discord as bgwxs.</p>
+
+      <h2>1. Summary</h2>
+      <p>Vaibik has no accounts, no sign-up and no database. It reads the command you type, fetches a public image, pin or song suggestion, and posts it in the same channel. It does not store personal data, and it does not sell or share personal data.</p>
+
+      <h2>2. What the bot receives</h2>
+      <p>When you use a slash command, Discord sends the bot the command name and options you chose, your Discord user ID and username, and the IDs of the server and channel. The bot uses this only to send its reply to the right place. It does not save this information to a database or file, and does not use it for profiling, advertising or analytics.</p>
+
+      <h2>3. What the bot keeps in memory</h2>
+      <p>To avoid repeating itself and to reduce requests to outside services, the bot temporarily keeps the following in its memory while it is running:</p>
+      <ul>
+        <li>links to the most recently shown posts;</li>
+        <li>lists of posts from the subreddits it uses, and pins found for an aesthetic (up to 30 minutes);</li>
+        <li>the list of music genres and the names of aesthetics.</li>
+      </ul>
+      <p>None of this describes any user. It is cleared whenever the bot restarts.</p>
+
+      <h2>4. Logs</h2>
+      <p>The bot does not keep logs of commands or users. While it runs, the operator's computer or hosting provider may show technical output, such as a start-up message or an error message, which only the operator can see. If a hosting provider retains such output, its own privacy policy applies.</p>
+
+      <h2>5. Outside services the bot uses</h2>
+      <h3>Reddit content (through meme-api.com)</h3>
+      <p>For <code>/meme</code>, <code>/pictures</code> and <code>/frutiger</code> the bot asks the public service meme-api.com for posts from specific subreddits. The only thing sent is the name of the subreddit. The bot shows the post title, image, vote count and a link to the original post.</p>
+      <h3>MusicBrainz</h3>
+      <p>For <code>/song roll</code> the bot queries the MusicBrainz database (musicbrainz.org) for genres and songs. MusicBrainz asks API users to identify themselves, so the operator's contact email is included in these requests. No information about Discord users is sent.</p>
+      <h3>CARI</h3>
+      <p>For <code>/style roll</code> the bot picks a random aesthetic from the Consumer Aesthetics Research Institute (cari.institute), loads its page, and shows the name, an image from the page and a link to the page. The name of the aesthetic is then used to find reference pins on Pinterest (see below). No information about Discord users is sent.</p>
+      <h3>Pinterest</h3>
+      <p>The reference suggestions that come with <code>/style roll</code> use the official Pinterest API (version 5) in read-only mode, with an access token belonging to the operator. After the bot picks an aesthetic, it looks up pins related to that aesthetic's name, for example from boards curated by the operator or through Pinterest's search where it is available to the app, and shows a few pins with their image, title and a link to the original pin. In detail:</p>
+      <ul>
+        <li>The only things sent to Pinterest are the name of the aesthetic and the operator's access token. Nothing about Discord users is sent.</li>
+        <li>Discord users are never asked to log in to Pinterest, connect a Pinterest account or grant permissions.</li>
+        <li>The bot does not access, collect or store any Pinterest data about other people.</li>
+        <li>Pin data is held in memory for up to 30 minutes to avoid repeated requests, and is not otherwise stored.</li>
+        <li>Pinterest data is not sold, shared, used for advertising, or used to train machine learning models. It is only displayed in Discord with a link back to the pin.</li>
+        <li>The access token is kept in the operator's private configuration and is never shown to users.</li>
+      </ul>
+      <h3>Discord</h3>
+      <p>Discord itself processes everything you write in its service under its own <a href="https://discord.com/privacy">Privacy Policy</a>.</p>
+      <h3>Images and previews</h3>
+      <p>The images the bot posts stay on the original servers (for example Reddit, Pinterest or CARI's file storage). When your Discord app or Discord's servers display an image or preview, those servers may receive technical information such as an IP address. The bot does not control this.</p>
+
+      <h2>6. Children</h2>
+      <p>Discord requires users to be at least 13 years old, or older where local law says so. Vaibik is not directed at children and does not knowingly collect personal information from anyone.</p>
+
+      <h2>7. Retention and your rights</h2>
+      <p>Because the bot does not store personal data, there is nothing to export or delete on our side. If you are in the EU, EEA or UK you have the right to ask for access to, correction or erasure of your personal data, to restrict or object to its processing, and to complain to your data protection authority. To make a request, email the operator. Processing the details described in section 2 is necessary to give you the response you asked for (legitimate interests under Art. 6(1)(f) GDPR).</p>
+
+      <h2>8. Security</h2>
+      <p>The bot asks for the minimum Discord permissions it needs: view channels, send messages and embed links. The bot's tokens are stored only in the operator's private configuration file.</p>
+
+      <h2>9. Changes to this policy</h2>
+      <p>If the bot's features or data handling change, this page will be updated and the date at the top will change.</p>
+
+      <h2>10. Contact</h2>
+      <p>Questions about this policy: <a href="mailto:timzinczenko@gmail.com">timzinczenko@gmail.com</a>.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 bgwxs. Vaibik is an independent hobby project.</p>
+    <p>Not affiliated with or endorsed by Discord, Reddit, Pinterest, MusicBrainz or CARI.</p>
+  </footer>
+</body>
+</html>
